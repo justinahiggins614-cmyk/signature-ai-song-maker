@@ -3,13 +3,13 @@
   "site": "Signature Music Studio",
   "site_number": 23,
   "network": "THE JAH NETWORK \u2014 27 sites",
-  "generated_at": "2026-12-01T22:41:48.935724+00:00",
+  "generated_at": "2026-12-02T00:41:47.037388+00:00",
   "archive": {
-    "songs": 523200,
-    "library_sounds": 522950,
+    "songs": 524200,
+    "library_sounds": 523950,
     "equipment": 350,
-    "beats": 261500,
-    "total": 1308000,
+    "beats": 262000,
+    "total": 1310500,
     "goals": {
       "songs": 1000000,
       "library_sounds": 1000000
@@ -17,13 +17,13 @@
     "id_ranges": {
       "song": {
         "first": "JAH-SONG-0000001",
-        "last": "JAH-SONG-0523200",
-        "count": 523200
+        "last": "JAH-SONG-0524200",
+        "count": 524200
       },
       "sound": {
         "first": "JAH-SOUND-0000001",
-        "last": "JAH-SOUND-0522950",
-        "count": 522950
+        "last": "JAH-SOUND-0523950",
+        "count": 523950
       },
       "gear": {
         "first": "JAH-GEAR-0000001",
@@ -32,8 +32,8 @@
       },
       "beat": {
         "first": "JAH-BEAT-0000001",
-        "last": "JAH-BEAT-0261500",
-        "count": 261500
+        "last": "JAH-BEAT-0262000",
+        "count": 262000
       }
     }
   },
@@ -73,8 +73,8 @@
   "voices_note": "All voices are synthesized. There are no human singers on this site \u2014 no exceptions.",
   "index": {
     "file": "data/index/index.json.gz",
-    "records": 1308000,
-    "sha256": "845c16131d19ea4b6f12e559024907c14ed5ca679a27658bd4c2103f8d6542f1",
+    "records": 1310500,
+    "sha256": "834874a415c9a3dad2ec57f5a005c7ead5ba07e9a61cadb719d7eef3a5dea3d0",
     "row_format": [
       "id",
       "title",
