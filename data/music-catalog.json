@@ -1,13 +1,13 @@
 {
  "site": "Signature Music Studio",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "counts": {
-  "song": 557200,
-  "sound": 556950,
+  "song": 558200,
+  "sound": 557950,
   "gear": 350,
-  "beat": 278500
+  "beat": 279000
  },
- "total_records": 1393000,
+ "total_records": 1395500,
  "format": "sharded-feed-index/1.0",
  "shards": [
   {
@@ -426,9 +426,9 @@
   },
   {
    "file": "data/catalog/cat-c00070.json.gz",
-   "records": 13000,
+   "records": 15500,
    "first_id": "JAH-BEAT-0275501",
-   "last_id": "JAH-BEAT-0278500"
+   "last_id": "JAH-BEAT-0279000"
   }
  ],
  "note": "Feed records live in the gz shards (GitHub 100MB file limit); fetch each data/catalog/*.json.gz for the full record list."
